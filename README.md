@@ -190,7 +190,7 @@ Create a Jenkins webhook
 pipeline {
     agent any
     tools {
-        jdk 'jdk21'
+        jdk 'jdk17'
         nodejs 'node26'
     }
     environment {
