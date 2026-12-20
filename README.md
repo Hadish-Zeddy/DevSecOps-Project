@@ -191,7 +191,7 @@ pipeline {
     agent any
     tools {
         jdk 'jdk21'
-        nodejs 'node16'
+        nodejs 'node26'
     }
     environment {
         SCANNER_HOME = tool 'sonar-scanner'
